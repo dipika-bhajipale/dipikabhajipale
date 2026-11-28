@@ -1,30 +1,48 @@
-# Dipika Bhajipale — Portfolio (v2)
+# Dipika Bhajipale — Portfolio
 
-Static site: HTML, CSS and vanilla JS. No build step.
+Personal portfolio for Dipika Prakash Bhajipale, a Java developer and Computer Science student. The site is built with HTML, CSS, and vanilla JavaScript; no build step is required.
 
-## Run
-```
-cd dipika-portfolio
+## Live portfolio
+
+Visit the deployed portfolio: [dipikabhajipale.vercel.app](https://dipikabhajipale.vercel.app)
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/dipika-bhajipale/)
+- [GitHub](https://github.com/dipikabhajipale1012-creator)
+- Email: [dipikabhajipale1012@gmail.com](mailto:dipikabhajipale1012@gmail.com)
+- [Download Dipika's résumé](assets/Dipika-Bhajipale-Resume.pdf)
+
+## Highlights
+
+- B.Tech student in Computer Science, with graduation expected in June 2027.
+- Building skills in Java, JavaScript, TypeScript, React, MySQL, and web development.
+- Portfolio projects include finance, student companion, and PG-finder concepts, plus Java mini-projects completed through the MKCL KLiC Java program.
+
+## Run locally
+
+From the repository root, start a local static server:
+
+```bash
 python -m http.server 8000
 ```
-Open http://localhost:8000 (needs internet for the CDN libraries and the footer video).
 
-## What's new
-- **GSAP ScrollSmoother** (gsap@3.15 from jsDelivr) for smooth scrolling, with ScrollTrigger-driven animations.
-- **3D particle sculpture** in the hero (replaces the big DB logo). Recoloured to mint/blue, follows the mouse, dissolves into particles as you scroll. Points live in `assets/particles-data.js`.
-- **Marquee strip** of the tech stack moving with scroll.
-- **Contact + footer merged** into one closing section with the animated footer art (Heritage Grove video, recoloured to the dark theme). No Heritage links or buttons.
-- **Lucide-style SVG icons** (inline sprite in `index.html`) for mail, GitHub, LinkedIn, download and arrows.
-- **Readability**: larger small-text sizes and lighter greys; fonts and palette unchanged.
+Then open [http://localhost:8000](http://localhost:8000). Internet access is needed for the CDN-hosted libraries, fonts, and footer video.
 
-## Files
-- `index.html` — structure and content
-- `styles.css` — design (v2 block at the end)
-- `script.js` — boot screen, menu, ScrollSmoother and all scroll animations
+## Repository structure
+
+- `index.html` — portfolio content and page structure
+- `styles.css` — styling and responsive layout
+- `script.js` — navigation and scroll animations
 - `sculpture.js` — Three.js hero sculpture
-- `assets/` — resume, favicon, particle data
+- `assets/Dipika-Bhajipale-Resume.pdf` — downloadable résumé
+- `assets/favicon.svg` — site favicon
+- `assets/particles-data.js` — 3D particle data loaded by the portfolio
 
-## Fallbacks
-- If the GSAP CDN fails, the page uses simple reveal-on-scroll.
-- If WebGL or Three.js fails, the original DB monogram is shown.
-- Reduced-motion users get a static page and a paused video.
+The page already references the favicon and particle data from `assets/`, and the résumé download points there too. Keep those three files at the listed paths so these links work.
+
+## Features
+
+- Animated 3D particle sculpture with a fallback for browsers without WebGL.
+- GSAP scroll animations, with a simpler reveal-on-scroll fallback if the CDN is unavailable.
+- Reduced-motion support.
